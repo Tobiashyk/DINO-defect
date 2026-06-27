@@ -120,8 +120,3 @@ Training outputs are written under `results/<out-dir>/`, including:
 Static example figures used for the README are stored in:
 - [results/figures/](results/figures/)
 - [results/visualization/](results/visualization/)
-
-## Notes
-- **PCB is intentionally excluded** from this coursework package.
-- The repository keeps the original `src`-based detection pipeline with only lightweight project-level simplifications.
-- This version is intended for demonstration, comparison, and coursework presentation rather than a full production benchmark release.
