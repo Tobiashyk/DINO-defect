@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+	<folder>proceed</folder>
+	<filename>SampleV1_1_mp4-52_jpg.rf.2c891fc2cf243f9c41425cd26e57299d.jpg</filename>
+	<path>proceed/images/train/SampleV1_1_mp4-52_jpg.rf.2c891fc2cf243f9c41425cd26e57299d.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Defect</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>25</xmin>
+			<ymin>148</ymin>
+			<xmax>88</xmax>
+			<ymax>208</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Bad Weld</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>26</xmin>
+			<ymin>160</ymin>
+			<xmax>556</xmax>
+			<ymax>202</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Good Weld</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>40</xmin>
+			<ymin>427</ymin>
+			<xmax>562</xmax>
+			<ymax>458</ymax>
+		</bndbox>
+	</object>
+</annotation>

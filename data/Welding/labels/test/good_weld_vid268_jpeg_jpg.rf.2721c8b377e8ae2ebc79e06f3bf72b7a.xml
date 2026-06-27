@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+	<folder>proceed</folder>
+	<filename>good_weld_vid268_jpeg_jpg.rf.2721c8b377e8ae2ebc79e06f3bf72b7a.jpg</filename>
+	<path>proceed/images/test/good_weld_vid268_jpeg_jpg.rf.2721c8b377e8ae2ebc79e06f3bf72b7a.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Good Weld</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>170</xmin>
+			<ymin>154</ymin>
+			<xmax>322</xmax>
+			<ymax>434</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Good Weld</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>245</xmin>
+			<ymin>26</ymin>
+			<xmax>359</xmax>
+			<ymax>156</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Good Weld</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>332</xmin>
+			<ymin>14</ymin>
+			<xmax>416</xmax>
+			<ymax>86</ymax>
+		</bndbox>
+	</object>
+</annotation>

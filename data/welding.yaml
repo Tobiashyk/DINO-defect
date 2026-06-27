@@ -1,0 +1,15 @@
+TRAIN_IMG: 'data/Welding/images/train'
+TRAIN_ANNOT: 'data/Welding/labels/train'
+VALID_IMG: 'data/Welding/images/val'
+VALID_ANNOT: 'data/Welding/labels/val'
+TEST_IMG: 'data/Welding/images/test'
+TEST_ANNOT: 'data/Welding/labels/test'
+
+CLASSES: [
+  '__background__',
+  'Bad Weld',
+  'Defect',
+  'Good Weld'
+]
+
+VISUALIZE_TRANSFORMED_IMAGES: false

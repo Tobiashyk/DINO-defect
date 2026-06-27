@@ -1,0 +1,22 @@
+TRAIN_IMG: 'data/GC10/images/train'
+TRAIN_ANNOT: 'data/GC10/labels/train'
+VALID_IMG: 'data/GC10/images/val'
+VALID_ANNOT: 'data/GC10/labels/val'
+TEST_IMG: 'data/GC10/images/test'
+TEST_ANNOT: 'data/GC10/labels/test'
+
+CLASSES: [
+  '__background__',
+  '1_chongkong',
+  '2_hanfeng',
+  '3_yueyawan',
+  '4_shuiban',
+  '5_youban',
+  '6_siban',
+  '7_yiwu',
+  '8_yahen',
+  '9_zhehen',
+  '10_yaozhe'
+]
+
+VISUALIZE_TRANSFORMED_IMAGES: false

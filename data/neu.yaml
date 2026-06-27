@@ -1,0 +1,18 @@
+TRAIN_IMG: 'data/NEU/images/train'
+TRAIN_ANNOT: 'data/NEU/labels/train'
+VALID_IMG: 'data/NEU/images/val'
+VALID_ANNOT: 'data/NEU/labels/val'
+TEST_IMG: 'data/NEU/images/test'
+TEST_ANNOT: 'data/NEU/labels/test'
+
+CLASSES: [
+  '__background__',
+  'crazing',
+  'inclusion',
+  'patches',
+  'pitted_surface',
+  'rolled-in_scale',
+  'scratches'
+]
+
+VISUALIZE_TRANSFORMED_IMAGES: false

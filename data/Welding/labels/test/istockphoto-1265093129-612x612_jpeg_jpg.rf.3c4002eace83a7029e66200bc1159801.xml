@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+	<folder>proceed</folder>
+	<filename>istockphoto-1265093129-612x612_jpeg_jpg.rf.3c4002eace83a7029e66200bc1159801.jpg</filename>
+	<path>proceed/images/test/istockphoto-1265093129-612x612_jpeg_jpg.rf.3c4002eace83a7029e66200bc1159801.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Bad Weld</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>218</xmin>
+			<ymin>116</ymin>
+			<xmax>382</xmax>
+			<ymax>368</ymax>
+		</bndbox>
+	</object>
+</annotation>

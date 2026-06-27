@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+	<folder>proceed</folder>
+	<filename>bad_weld_vid644_jpeg_jpg.rf.e6550f4e18eb3c630d35f229de5cf860.jpg</filename>
+	<path>proceed/images/val/bad_weld_vid644_jpeg_jpg.rf.e6550f4e18eb3c630d35f229de5cf860.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Bad Weld</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>337</xmin>
+			<ymin>2</ymin>
+			<xmax>436</xmax>
+			<ymax>640</ymax>
+		</bndbox>
+	</object>
+</annotation>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+	<folder>proceed</folder>
+	<filename>good_weld_vid1682_jpeg_jpg.rf.10257117cffe5eadf40ec722c68a44ec.jpg</filename>
+	<path>proceed/images/train/good_weld_vid1682_jpeg_jpg.rf.10257117cffe5eadf40ec722c68a44ec.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Good Weld</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>152</xmin>
+			<ymin>194</ymin>
+			<xmax>634</xmax>
+			<ymax>341</ymax>
+		</bndbox>
+	</object>
+</annotation>

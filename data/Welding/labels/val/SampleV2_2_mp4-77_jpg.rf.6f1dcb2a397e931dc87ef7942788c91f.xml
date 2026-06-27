@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+	<folder>proceed</folder>
+	<filename>SampleV2_2_mp4-77_jpg.rf.6f1dcb2a397e931dc87ef7942788c91f.jpg</filename>
+	<path>proceed/images/val/SampleV2_2_mp4-77_jpg.rf.6f1dcb2a397e931dc87ef7942788c91f.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Good Weld</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>316</xmin>
+			<ymin>153</ymin>
+			<xmax>354</xmax>
+			<ymax>569</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Good Weld</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>524</xmin>
+			<ymin>138</ymin>
+			<xmax>544</xmax>
+			<ymax>640</ymax>
+		</bndbox>
+	</object>
+</annotation>
